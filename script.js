@@ -1,5 +1,4 @@
 
-// 🔥 MOBILE MENU TOGGLE
 const toggle = document.getElementById("menu-toggle");
 const nav = document.getElementById("nav");
 
@@ -9,7 +8,7 @@ if (toggle && nav) {
   });
 }
 
-// 🔥 CLOSE MENU WHEN CLICKING A LINK (Mobile)
+
 const navLinks = document.querySelectorAll("#nav a");
 
 navLinks.forEach(link => {
@@ -20,7 +19,7 @@ navLinks.forEach(link => {
   });
 });
 
-// 🔥 ACTIVE LINK HIGHLIGHT (Optional)
+
 const currentPage = window.location.pathname.split("/").pop();
 
 navLinks.forEach(link => {
@@ -28,3 +27,29 @@ navLinks.forEach(link => {
     link.classList.add("active");
   }
 });
+
+
+// LOGIN
+function login() {
+  let email = document.getElementById("loginEmail").value;
+  let pass = document.getElementById("loginPassword").value;
+
+  if (email === "" || pass === "") {
+    alert("Please fill all fields!");
+  } else {
+    alert("Login Successful!");
+  }
+}
+
+// SIGNUP
+function signup() {
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let pass = document.getElementById("password").value;
+
+  if (name === "" || email === "" || pass === "") {
+    alert("Please fill all fields!");
+  } else {
+    alert("Signup Successful!");
+  }
+}
