@@ -2,20 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Login - Stackly</title>
+  <title>Login - Stackly IT Solutions</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <!-- CSS -->
   <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
 
-<!-- NAVBAR -->
+<!-- 🔝 NAVBAR -->
 <header>
   <div class="logo">
-      <img src="images/stackly.logo.jpeg" alt="Stackly Logo">
-
+    <img src="images/stackly.logo.jpeg" alt="Stackly Logo">
   </div>
+
   <div class="menu-toggle" id="menu-toggle">☰</div>
 
   <nav id="nav">
@@ -24,39 +28,75 @@
     <a href="services.html">Services</a>
     <a href="projects.html">Projects</a>
     <a href="contact.html">Contact</a>
-    <a href="login.html" class="active">Login</a>
+    <a href="login.html" class="login-btn active">Login</a>
   </nav>
 </header>
 
-<!-- LOGIN FORM -->
- <section class="auth-body">
-<div class="auth-box">
-  <h2>Login</h2>
+<!-- 🔐 LOGIN SECTION -->
+<section class="login-page">
 
-  <input type="email" id="loginEmail" placeholder="Email">
-  <input type="password" id="loginPassword" placeholder="Password">
+  <div class="login-container">
 
-  <!-- NEW: ROLE SELECT -->
-  <select id="loginRole">
-    <option value="">Select Role</option>
-    <option value="employee">Employee</option>
-    <option value="admin">Admin</option>
-  </select>
+    <!-- LOGO -->
+    <img src="images/logo.png" class="login-logo">
 
-  <button onclick="login()">Login</button>
+    <h2>Welcome back!</h2>
+    <p>Please login to your account.</p>
 
-  <p>Don't have an account? <a href="signup.html">Sign up</a></p>
-</div>
+    <!-- EMAIL -->
+    <div class="input-box">
+      <i class="fa fa-envelope"></i>
+      <input type="email" id="loginEmail" placeholder="Email Address">
+    </div>
+
+    <!-- PASSWORD -->
+    <div class="input-box">
+      <i class="fa fa-lock"></i>
+      <input type="password" id="loginPassword" placeholder="Password">
+    </div>
+
+    <!-- ROLE -->
+    <div class="input-box">
+      <i class="fa fa-users"></i>
+      <select id="loginRole">
+        <option value="">Select Portal</option>
+        <option value="employee">Employee Portal</option>
+        <option value="admin">Admin Portal</option>
+      </select>
+    </div>
+
+    <!-- OPTIONS -->
+    <div class="options">
+      <label><input type="checkbox"> Remember me</label>
+      <a href="#">Forgot Password?</a>
+    </div>
+
+    <!-- BUTTON -->
+    <button onclick="login()" class="login-btn-main">
+      Login to Account <i class="fa fa-arrow-right"></i>
+    </button>
+
+    <!-- LINKS -->
+    <p class="bottom-text">
+      Don't have an account? <a href="signup.html">Create an Account</a>
+    </p>
+
+    <p class="back-home">
+      <a href="index.html"><i class="fa fa-arrow-left"></i> Back to Home</a>
+    </p>
+
+  </div>
+
 </section>
 
-<!-- 🔥 FOOTER -->
+<!-- 🔻 FOOTER -->
 <footer class="footer">
   <div class="footer-container">
 
     <div class="footer-box">
-      <h2>STACKLY</h2>
-       <p>Your Trusted IT Partner  🔥</p>
-       <p>Delivering reliable and modern technology solutions..</p>
+      <img src="images/logo.png" style="height:40px;">
+      <p>Smart IT Solutions for Modern Businesses 💻</p>
+      <p>Empowering businesses with innovative technology.</p>
     </div>
 
     <div class="footer-box">
@@ -69,25 +109,17 @@
 
     <div class="footer-box">
       <h3>Support</h3>
-      
-    <p>Help Center</p>
-    <p>Technical Support</p>
-    <p>Service Requests</p>
-     <p>Privacy Policy</p>
+      <p>Help Center</p>
+      <p>Technical Support</p>
+      <p>Service Requests</p>
+      <p>Privacy Policy</p>
     </div>
 
     <div class="footer-box">
       <h3>Contact</h3>
-      <p>📍 Chennai, Tamil Nadu, India</p>
-      <p>📞 +91 7330854744</p>
+      <p>📍 Chennai, India</p>
+      <p>📞 +91 98765 43210</p>
       <p>✉ support@stackly.com</p>
-    </div>
-
-    <div class="footer-box">
-      <h3>Subscribe</h3>
-      <p>Get latest offers 🔥</p>
-      <input type="email" placeholder="Your email">
-      <button>Subscribe</button>
     </div>
 
   </div>
@@ -103,6 +135,7 @@
     © 2026 Stackly. All rights reserved.
   </p>
 </footer>
+
 <script src="script.js"></script>
 </body>
 </html>

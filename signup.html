@@ -6,99 +6,59 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
-<body>
+<body class="login-page">
 
-<!-- NAVBAR -->
-<header>
-  <div class="logo">
-      <img src="images/stackly.logo.jpeg" alt="Stackly Logo">
+<div class="login-container">
 
-  </div>
-  <div class="menu-toggle" id="menu-toggle">☰</div>
+  <!-- LOGO -->
+  <img src="images/logo.png" class="login-logo">
 
-  <nav id="nav">
-    <a href="index.html">Home</a>
-    <a href="login.html">Login</a>
-    <a href="signup.html" class="active">Signup</a>
-  </nav>
-</header>
-
-<!-- SIGNUP FORM -->
- <section class="auth-body">
-<div class="auth-box">
   <h2>Create Account</h2>
+  <p>Register to get started</p>
 
-  <input type="email" id="email" placeholder="Email">
-  <input type="password" id="password" placeholder="Password">
-
-  <!-- NEW: ROLE SELECT -->
-  <select id="role">
-    <option value="">Select Role</option>
-    <option value="employee">Employee</option>
-    <option value="admin">Admin</option>
-  </select>
-
-  <button onclick="signup()">Sign Up</button>
-
-  <p>Already have an account? <a href="login.html">Login</a></p>
-</div>
-</section>
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer-container">
-
-    <div class="footer-box">
-      <h2>Stackly</h2>
-       <p>Your Trusted IT Partner  🔥</p>
-       <p>Delivering reliable and modern technology solutions..</p>
-    </div>
-
-    <div class="footer-box">
-      <h3>Quick Links</h3>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="services.html">Services</a>
-      <a href="projects.html">Projects</a>
-    </div>
-
-    <div class="footer-box">
-      <h3>Support</h3>
-      
-    <p>Help Center</p>
-    <p>Technical Support</p>
-    <p>Service Requests</p>
-     <p>Privacy Policy</p>
-    </div>
-
-    <div class="footer-box">
-      <h3>Contact</h3>
-      <p>📍 Chennai, Tamil Nadu, India</p>
-      <p>📞 +91 7330854744</p>
-      <p>✉ support@stackly.com</p>
-    </div>
-
-    <div class="footer-box">
-      <h3>Subscribe</h3>
-      <p>Get latest offers 🔥</p>
-      <input type="email" placeholder="Your email">
-      <button>Subscribe</button>
-    </div>
-
+  <!-- EMAIL -->
+  <div class="input-box">
+    <i class="fa fa-envelope"></i>
+    <input type="email" id="email" placeholder="Email Address">
   </div>
 
-  <div class="social">
-    <i class="fab fa-facebook"></i>
-    <i class="fab fa-instagram"></i>
-    <i class="fab fa-twitter"></i>
-    <i class="fab fa-youtube"></i>
+  <!-- PASSWORD -->
+  <div class="input-box">
+    <i class="fa fa-lock"></i>
+    <input type="password" id="password" placeholder="Password">
   </div>
 
-  <p class="copyright">
-    © 2026 Stackly. All rights reserved.
+  <!-- ROLE -->
+  <div class="input-box">
+    <i class="fa fa-users"></i>
+    <select id="role">
+      <option value="">Select Role</option>
+      <option value="employee">Employee</option>
+      <option value="admin">Admin</option>
+    </select>
+  </div>
+
+  <!-- BUTTON -->
+  <button onclick="signup()" class="login-btn-main">
+    Create Account <i class="fa fa-arrow-right"></i>
+  </button>
+
+  <!-- LINKS -->
+  <p class="bottom-text">
+    Already have an account? <a href="login.html">Login</a>
   </p>
-</footer>
+
+  <p class="back-home">
+    <a href="index.html"><i class="fa fa-arrow-left"></i> Back to Home</a>
+  </p>
+
+</div>
+
 <script src="script.js"></script>
 </body>
 </html>
