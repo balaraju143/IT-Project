@@ -264,11 +264,6 @@ nav {
 }
 
 
-
-  nav.active {
-    display: flex;
-  }
-
 /* Auth Pages */
 .auth-body {
   display: flex;
@@ -378,7 +373,7 @@ nav {
   font-size: 14px;
   margin-left: 10px;
   text-decoration: none;
-  display: inline-block;
+  display: block;
 }
 
 .login-btn:hover {
