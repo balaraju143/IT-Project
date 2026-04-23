@@ -33,23 +33,24 @@ navLinks.forEach(link => {
 function login() {
   let email = document.getElementById("loginEmail").value;
   let pass = document.getElementById("loginPassword").value;
+  let role = document.getElementById("loginRole").value;
 
-  if (email === "" || pass === "") {
+  if (email === "" || pass === "" || role === "") {
     alert("Please fill all fields!");
   } else {
-    alert("Login Successful!");
+    alert("Login Successful as " + role);
   }
 }
 
 // SIGNUP
 function signup() {
-  let name = document.getElementById("name").value;
   let email = document.getElementById("email").value;
   let pass = document.getElementById("password").value;
+  let role = document.getElementById("role").value;
 
-  if (name === "" || email === "" || pass === "") {
+  if (email === "" || pass === "" || role === "") {
     alert("Please fill all fields!");
   } else {
-    alert("Signup Successful!");
+    alert("Signup Successful as " + role);
   }
 }

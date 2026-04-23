@@ -12,7 +12,10 @@
 
 <!-- NAVBAR -->
 <header>
-  <div class="logo">STACKLY</div>
+  <div class="logo">
+      <img src="images/stackly.logo.jpeg" alt="Stackly Logo">
+
+  </div>
   <div class="menu-toggle" id="menu-toggle">☰</div>
 
   <nav id="nav">
@@ -23,25 +26,31 @@
 </header>
 
 <!-- SIGNUP FORM -->
-<section class="auth-body">
-  <div class="auth-box">
-    <h2>Create Account</h2>
+ <section class="auth-body">
+<div class="auth-box">
+  <h2>Create Account</h2>
 
-    <input type="text" id="name" placeholder="Full Name">
-    <input type="email" id="email" placeholder="Email">
-    <input type="password" id="password" placeholder="Password">
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
 
-    <button onclick="signup()">Sign Up</button>
+  <!-- NEW: ROLE SELECT -->
+  <select id="role">
+    <option value="">Select Role</option>
+    <option value="employee">Employee</option>
+    <option value="admin">Admin</option>
+  </select>
 
-    <p>Already have an account? <a href="login.html">Login</a></p>
-  </div>
+  <button onclick="signup()">Sign Up</button>
+
+  <p>Already have an account? <a href="login.html">Login</a></p>
+</div>
 </section>
-<!-- 🔥 FOOTER -->
+<!-- FOOTER -->
 <footer class="footer">
   <div class="footer-container">
 
     <div class="footer-box">
-      <h2>STACKLY</h2>
+      <h2>Stackly</h2>
        <p>Your Trusted IT Partner  🔥</p>
        <p>Delivering reliable and modern technology solutions..</p>
     </div>

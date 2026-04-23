@@ -12,7 +12,10 @@
 
 <!-- NAVBAR -->
 <header>
-  <div class="logo">STACKLY</div>
+  <div class="logo">
+      <img src="images/stackly.logo.jpeg" alt="Stackly Logo">
+
+  </div>
   <div class="menu-toggle" id="menu-toggle">☰</div>
 
   <nav id="nav">
@@ -26,19 +29,25 @@
 </header>
 
 <!-- LOGIN FORM -->
-<section class="auth-body">
-  <div class="auth-box">
-    <h2>Login</h2>
+ <section class="auth-body">
+<div class="auth-box">
+  <h2>Login</h2>
 
-    <input type="email" id="loginEmail" placeholder="Email">
-    <input type="password" id="loginPassword" placeholder="Password">
+  <input type="email" id="loginEmail" placeholder="Email">
+  <input type="password" id="loginPassword" placeholder="Password">
 
-    <button onclick="login()">Login</button>
+  <!-- NEW: ROLE SELECT -->
+  <select id="loginRole">
+    <option value="">Select Role</option>
+    <option value="employee">Employee</option>
+    <option value="admin">Admin</option>
+  </select>
 
-    <p>Don't have an account? <a href="signup.html">Sign up</a></p>
-  </div>
+  <button onclick="login()">Login</button>
+
+  <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+</div>
 </section>
-
 
 <!-- 🔥 FOOTER -->
 <footer class="footer">
